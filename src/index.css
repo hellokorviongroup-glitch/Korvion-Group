@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&family=Roboto:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@keyframes marquee {
+  0% { transform: translateX(-33.333333%); }
+  100% { transform: translateX(0); }
+}
+
+.animate-marquee {
+  animation: marquee 60s linear infinite;
+}
+
+@theme {
+  --font-sans: "Inter", "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-blue: #1D4ED8;
+  --color-brand-purple: #7C3AED;
+  --color-brand-cyan: #06B6D4;
+}
+
+body {
+  font-family: var(--font-sans);
+  @apply bg-white text-gray-900 dark:bg-[#050B14] dark:text-white transition-colors duration-300;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.text-secondary {
+  color: #94A3B8;
+}
+
+.bg-hero-gradient {
+  background: linear-gradient(to bottom right, #050B14, #0B0F19);
+}
+
+.bg-cta-gradient {
+  background: linear-gradient(135deg, #050B14, #111827);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #D97706, #FDE047);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #D97706, #B45309);
+  color: white;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #F59E0B, #D97706);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(217, 119, 6, 0.2), 0 2px 4px -1px rgba(217, 119, 6, 0.1);
+}
+
+.btn-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: transparent;
+  color: #FFFFFF;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-secondary:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.05);
+  transform: translateY(-1px);
+}
+
+/* Minimalist corporate feeling styles */
+::selection {
+  background-color: #D97706;
+  color: white;
+}
+
+/* ==========================================================================
+   MOBILE RESPONSIVE FIXES (max-width: 768px)
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+  /* 1. Prevent Horizontal Scrolling */
+  html, body {
+    overflow-x: hidden !important;
+    width: 100vw !important;
+  }
+
+  /* 2. Scale down oversized typography */
+  h1, .text-5xl, .text-6xl, .text-7xl { font-size: 2.25rem !important; line-height: 1.15 !important; }
+  h2, .text-3xl, .text-4xl { font-size: 1.75rem !important; line-height: 1.3 !important; }
+  h3, .text-xl, .text-2xl { font-size: 1.25rem !important; line-height: 1.4 !important; }
+
+  /* 3. Convert layouts to clean vertical stack */
+  .grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  /* 4. Fix oversized padding, layout spacing, and margins */
+  section {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+  
+  .p-8, .p-10, .p-12, .px-12, .py-16, .py-24, .py-32 {
+    padding: 1.5rem !important;
+  }
+
+  .mb-16, .mb-20, .mb-24 {
+    margin-bottom: 2rem !important;
+  }
+  
+  .mt-16, .mt-20, .mt-24 {
+    margin-top: 2rem !important;
+  }
+
+  /* 5. Make interactive elements touch-friendly, but not oversized */
+  button, input, select, textarea {
+    min-height: 48px !important;
+    font-size: 1rem !important;
+  }
+  
+  /* Buttons should span full width on actions */
+  section.text-center a {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* Resize Images naturally */
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Resize floating CTA */
+  a.fixed.bottom-5.right-5 {
+    bottom: 1rem !important;
+    right: 1rem !important;
+    padding: 0.75rem 1.25rem !important;
+    font-size: 14px !important;
+    width: auto !important;
+  }
+}

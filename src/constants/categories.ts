@@ -1,0 +1,42 @@
+export const CREATOR_CATEGORIES: Record<string, string[]> = {
+  "Fashion": ["Streetwear", "Luxury", "Ethnic", "Sportswear", "Casual", "Thrifting"],
+  "Beauty": ["Makeup", "Skincare", "Haircare", "Nail Art"],
+  "Fitness": ["Bodybuilding", "Yoga", "Crossfit", "Home Workouts", "Weight Loss"],
+  "Health & Wellness": ["Mental Health", "Nutrition", "Alternative Medicine", "Meditation"],
+  "Tech": ["Gadget Reviews", "Software Tutorials", "PC Building", "Mobile Tech"],
+  "Gaming": ["PC Gaming", "Console Gaming", "Mobile Gaming", "Streaming", "Esports"],
+  "Education": ["Language Learning", "STEM", "Exam Prep", "Career Advice"],
+  "Finance (Finance Influencers)": ["Personal Finance", "Crypto", "Investing", "Real Estate", "Trading"],
+  "Travel": ["Backpacking", "Luxury Travel", "Solo Travel", "Van Life"],
+  "Food & Cooking": ["Recipes", "Restaurant Reviews", "Baking", "Vegan/Vegetarian"],
+  "Lifestyle": ["Vlogging", "Daily Routine", "Minimalist", "Home Decor"],
+  "Entertainment": ["Movies/TV Reviews", "Celebrity Gossip", "Pop Culture"],
+  "Comedy": ["Skits", "Stand-up", "Pranks", "Parody"],
+  "Music / Dance": ["Covers", "Original Music", "Choreography", "Tutorials"],
+  "Sports": ["Football", "Basketball", "Cricket", "Extreme Sports"],
+  "Photography / Videography": ["Tutorials", "Gear Reviews", "Cinematography", "Editing"],
+  "Motivation / Self-growth": ["Productivity", "Life Coaching", "Inspirational"],
+  "News / Commentary": ["Politics", "Social Issues", "Pop Culture Commentary"],
+  "AI / Tech Creators": ["Generative AI", "Machine Learning", "Automation"],
+  "Parenting / Family": ["Motherhood/Fatherhood", "Childcare", "Family Vlogs"],
+  "Other": ["Other"]
+};
+
+export const BRAND_CATEGORIES: Record<string, string[]> = {
+  "Fashion Brands": ["Clothing", "Footwear", "Accessories", "Jewelry"],
+  "Beauty & Cosmetics": ["Skincare", "Makeup", "Haircare", "Fragrance"],
+  "Electronics / Tech Brands": ["Consumer Electronics", "Mobile Accessories", "PC Hardware"],
+  "SaaS / Software Companies": ["B2B SaaS", "B2C Apps", "Productivity Tools", "AI Software"],
+  "E-commerce Stores": ["General Retail", "D2C Brands", "Marketplaces"],
+  "Food & Beverage": ["Packaged Foods", "Beverages", "Restaurants/Cafes", "Supplements"],
+  "Fitness & Supplements": ["Gym Equipment", "Nutrition Supplements", "Activewear"],
+  "Travel & Hospitality": ["Hotels/Resorts", "Airlines", "Travel Agencies"],
+  "Education Platforms": ["EdTech", "Online Courses", "Universities/Schools"],
+  "Finance / Fintech": ["Banking", "Payment Apps", "Crypto/Web3", "Insurance"],
+  "Real Estate": ["Agencies", "PropTech", "Commercial Real Estate"],
+  "Gaming Companies": ["Game Studios", "Hardware Brands", "Esports Orgs"],
+  "Automobile Brands": ["Car Manufacturers", "Accessories", "Dealerships"],
+  "Healthcare / Pharma": ["Medical Devices", "Clinics", "Pharmaceutical"],
+  "Startups": ["Tech Startups", "Consumer Startups", "B2B Startups"],
+  "Other": ["Other"]
+};
